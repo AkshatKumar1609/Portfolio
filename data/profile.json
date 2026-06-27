@@ -1,0 +1,72 @@
+{
+  "name": "Akshat Kumar",
+  "tagline": "Machine Learning & Deep Learning Engineer",
+  "institution": "B.TECH CSE · NIT PATNA",
+  "bio": "I build intelligent systems that learn, adapt, and scale. Passionate about deep learning architectures, computer vision, and the intersection of mathematics and code — turning research into real-world applications.",
+  "email": "akshat.kumar@example.com",
+  "phone": "+91-XXXXXXXXXX",
+  "location": "Patna, Bihar, India",
+  "openToWork": true,
+  "cvUrl": "/resume.pdf",
+  "photo": "/profile.jpg",
+  "metrics": {
+    "projectsBuilt": "15+",
+    "openToWork": "Yes",
+    "graduationYear": "2027",
+    "mainFocus": "Deep Learning"
+  },
+  "social": {
+    "github": "https://github.com/AkshatKr1609",
+    "linkedin": "https://linkedin.com/in/akshat-kumar",
+    "twitter": "https://twitter.com/AkshatKr2005",
+    "codeforces": "https://codeforces.com/profile/AkshatKr1609",
+    "codechef": "https://www.codechef.com/users/stud_dawn_22",
+    "leetcode": "https://leetcode.com/u/AkshatKr2005/"
+  },
+  "competitiveProgramming": {
+    "leetcode": {
+      "username": "AkshatKr2005",
+      "profileUrl": "https://leetcode.com/u/AkshatKr2005/",
+      "staticRating": "1890",
+      "staticBadge": "Knight"
+    },
+    "codeforces": {
+      "handle": "AkshatKr1609",
+      "profileUrl": "https://codeforces.com/profile/AkshatKr1609",
+      "staticRating": "798",
+      "staticRank": "Newbie"
+    },
+    "codechef": {
+      "username": "stud_dawn_22",
+      "profileUrl": "https://www.codechef.com/users/stud_dawn_22",
+      "staticRating": "1432",
+      "stars": "3★"
+    }
+  },
+  "skills": [
+    "Python", "PyTorch", "TensorFlow", "Scikit-Learn",
+    "OpenCV", "NumPy", "Pandas", "Matplotlib",
+    "FastAPI", "Flask", "Next.js", "TypeScript",
+    "PostgreSQL", "MongoDB", "Redis",
+    "Docker", "Git", "Linux", "Jupyter"
+  ],
+  "experience": [
+    {
+      "title": "Building towards core ML systems",
+      "type": "Current Focus",
+      "period": "2024 — Present",
+      "description": "Architecting production-grade machine learning pipelines with an emphasis on model interpretability, efficient inference, and scalable deployment. Currently deepening expertise in transformer architectures and computer vision systems.",
+      "highlights": [
+        "Implemented custom LSTM architectures for sequence modelling",
+        "Built end-to-end CNN pipelines for image classification",
+        "Exploring diffusion models and attention mechanisms"
+      ]
+    }
+  ],
+  "status": {
+    "availability": "Available For Hire",
+    "responseTime": "< 24 hours",
+    "preferredRoles": ["ML Engineer", "DL Researcher", "SWE Intern"],
+    "workMode": "Remote / Hybrid"
+  }
+}

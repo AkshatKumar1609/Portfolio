@@ -1,49 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ─── Design Tokens ──────────────────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base palette */
+  --bg: #FAFAF7;
+  --bg-card: #F5F3EE;
+  --surface: #FFFFFF;
+  --text-primary: #1C1C1E;
+  --text-secondary: #5C5C60;
+  --text-muted: #9C9CA0;
+  --border: rgba(28, 28, 30, 0.08);
+  --border-strong: rgba(28, 28, 30, 0.14);
+
+  /* Card tones */
+  --card-lavender: #EDE8F5;
+  --card-peach: #F5E8DC;
+  --card-mint: #DFF0E8;
+  --card-rose: #F5DFE2;
+  --card-cream: #F7F3ED;
+
+  /* Accent */
+  --accent-lavender: #9B8FC7;
+  --accent-mint: #7DC9A8;
+  --accent-peach: #E8A87C;
+  --accent-rose: #E8A0A8;
+  --accent-slate: #2C2C30;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  /* Spacing */
+  --section-pad: 2.5rem 3.5rem;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* Shadow */
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.04), 0 4px 16px rgba(0,0,0,0.05);
+  --shadow-hover: 0 8px 32px rgba(0,0,0,0.10);
+
+  /* Animation */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration: 280ms;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Reset & Base ───────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
-  height: 100%;
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  height: 100%;
+  overflow: hidden;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  height: 100%;
+  overflow: hidden;
 }
 
-a {
-  color: inherit;
+/* ─── Mesh Gradient Background ───────────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 10%, rgba(216, 208, 238, 0.38) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 85% 20%, rgba(213, 238, 228, 0.30) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 55% at 50% 85%, rgba(245, 232, 215, 0.28) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 40% at 90% 75%, rgba(232, 218, 245, 0.22) 0%, transparent 55%),
+    radial-gradient(ellipse 40% 35% at 10% 80%, rgba(210, 240, 228, 0.20) 0%, transparent 55%);
+  background-color: var(--bg);
+  pointer-events: none;
+}
+
+/* ─── Typography ─────────────────────────────────────────────── */
+.serif { font-family: var(--font-serif); }
+.sans  { font-family: var(--font-sans); }
+
+h1, h2, h3 { font-family: var(--font-serif); line-height: 1.2; }
+p { font-family: var(--font-sans); }
+
+/* ─── Layout Utilities ───────────────────────────────────────── */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+/* ─── Section Header ─────────────────────────────────────────── */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+.section-header .section-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--border-strong);
+}
+.section-header .section-num {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  font-style: italic;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.section-header .section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+/* ─── Card Utility ───────────────────────────────────────────── */
+.card {
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border);
+  transition: box-shadow var(--duration) var(--ease-out),
+              transform var(--duration) var(--ease-out);
+}
+.card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+
+/* ─── Tag / Capsule ──────────────────────────────────────────── */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background: rgba(28,28,30,0.06);
+  border: 1px solid var(--border);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+/* ─── Button ─────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--duration) var(--ease-out);
   text-decoration: none;
+  border: none;
+  letter-spacing: 0.01em;
+}
+.btn-primary {
+  background: var(--accent-slate);
+  color: #FFFFFF;
+}
+.btn-primary:hover {
+  background: #3D3D42;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(44,44,48,0.25);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--accent-slate);
+  border: 1.5px solid var(--accent-slate);
+}
+.btn-outline:hover {
+  background: var(--accent-slate);
+  color: #FFFFFF;
+  transform: translateY(-1px);
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+/* ─── Pill Tag (outlined) ────────────────────────────────────── */
+.pill-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  background: transparent;
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(28,28,30,0.15); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(28,28,30,0.25); }
+
+/* ─── Selection ──────────────────────────────────────────────── */
+::selection {
+  background: rgba(155, 143, 199, 0.25);
+  color: var(--text-primary);
+}
+
+/* ─── Focus ring ─────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--accent-lavender);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ─── Animations ─────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.8); }
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 0.65s var(--ease-out) forwards;
+}
+.fade-up-delay-1 { animation-delay: 0.1s; }
+.fade-up-delay-2 { animation-delay: 0.2s; }
+.fade-up-delay-3 { animation-delay: 0.3s; }
+.fade-up-delay-4 { animation-delay: 0.45s; }
+.fade-up-delay-5 { animation-delay: 0.6s; }
+
+/* ─── Main Layout — Full-Page Scroll Snap ────────────────────── */
+.main-content {
+  margin-left: 80px; /* offset for floating dock */
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  /* Custom scrollbar hidden for clean full-page feel */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.main-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* Every section is exactly one full viewport page */
+.main-content section {
+  height: 100vh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Footer snaps like a page too */
+.main-content footer {
+  height: 100vh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding-bottom: 72px;
+  }
+  :root {
+    --section-pad: 1.5rem 1.25rem;
+  }
+  .container {
+    padding: 0 1.25rem;
   }
 }

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "cravecaster",
+    "name": "CraveCaster",
+    "shortDesc": "AI-powered food discovery & recommendation engine",
+    "longDesc": "A full-stack personalized food recommendation platform that leverages collaborative filtering and content-based ML models to predict user cravings based on mood, time, and past behavior. Features a real-time preference learning engine with sub-100ms inference latency.",
+    "tags": ["Python", "FastAPI", "PyTorch", "React", "PostgreSQL", "Redis"],
+    "liveUrl": "https://github.com/AkshatKr1609/CraveCaster",
+    "githubUrl": "https://github.com/AkshatKr1609/CraveCaster",
+    "color": "lavender",
+    "size": "large",
+    "features": [
+      "Collaborative filtering recommendation engine",
+      "Real-time preference learning",
+      "Mood-based food discovery",
+      "Sub-100ms ML inference"
+    ]
+  },
+  {
+    "id": "product-catalog-utility",
+    "name": "Product-Catalog-Utility",
+    "shortDesc": "Intelligent product cataloging & metadata enrichment tool",
+    "longDesc": "An automated pipeline that uses NLP and computer vision to extract, enrich, and structure product metadata from raw inputs. Supports bulk processing of e-commerce catalog data with 95%+ accuracy on category classification.",
+    "tags": ["Python", "Transformers", "OpenCV", "FastAPI", "MongoDB"],
+    "liveUrl": null,
+    "githubUrl": "https://github.com/AkshatKr1609/Product-Catalog-Utility",
+    "color": "peach",
+    "size": "medium",
+    "features": [
+      "NLP-driven metadata extraction",
+      "Computer vision category detection",
+      "Bulk processing pipeline",
+      "95%+ classification accuracy"
+    ]
+  },
+  {
+    "id": "next-word-prediction",
+    "name": "NextWordPrediction",
+    "shortDesc": "LSTM-based neural language model for next-word generation",
+    "longDesc": "A from-scratch LSTM language model trained on custom corpora for next-word prediction. Achieves competitive perplexity scores with a lightweight architecture suitable for edge deployment.",
+    "tags": ["Python", "PyTorch", "LSTM", "NLP"],
+    "liveUrl": null,
+    "githubUrl": "https://github.com/AkshatKr1609/NextWordPrediction",
+    "color": "mint",
+    "size": "small",
+    "features": [
+      "Custom LSTM architecture",
+      "Edge-optimized inference",
+      "Competitive perplexity scores"
+    ]
+  },
+  {
+    "id": "vision-system",
+    "name": "Vision System",
+    "shortDesc": "Real-time object detection & scene understanding pipeline",
+    "longDesc": "An end-to-end computer vision system for real-time multi-class object detection using YOLOv8 fine-tuning, with integrated scene graph generation for downstream reasoning tasks.",
+    "tags": ["PyTorch", "YOLOv8", "OpenCV", "CUDA"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "color": "rose",
+    "size": "small",
+    "status": "In Progress",
+    "features": [
+      "YOLOv8 fine-tuning pipeline",
+      "Scene graph generation",
+      "CUDA-optimized inference"
+    ]
+  },
+  {
+    "id": "vision-system",
+    "name": "Vision System",
+    "shortDesc": "Real-time object detection & scene understanding pipeline",
+    "longDesc": "An end-to-end computer vision system for real-time multi-class object detection using YOLOv8 fine-tuning, with integrated scene graph generation for downstream reasoning tasks.",
+    "tags": ["PyTorch", "YOLOv8", "OpenCV", "CUDA"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "color": "rose",
+    "size": "small",
+    "status": "In Progress",
+    "features": [
+      "YOLOv8 fine-tuning pipeline",
+      "Scene graph generation",
+      "CUDA-optimized inference"
+    ]
+  },
+  {
+    "id": "vision-system",
+    "name": "Vision System",
+    "shortDesc": "Real-time object detection & scene understanding pipeline",
+    "longDesc": "An end-to-end computer vision system for real-time multi-class object detection using YOLOv8 fine-tuning, with integrated scene graph generation for downstream reasoning tasks.",
+    "tags": ["PyTorch", "YOLOv8", "OpenCV", "CUDA"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "color": "rose",
+    "size": "small",
+    "status": "In Progress",
+    "features": [
+      "YOLOv8 fine-tuning pipeline",
+      "Scene graph generation",
+      "CUDA-optimized inference"
+    ]
+  },
+  {
+    "id": "vision-system",
+    "name": "Vision System",
+    "shortDesc": "Real-time object detection & scene understanding pipeline",
+    "longDesc": "An end-to-end computer vision system for real-time multi-class object detection using YOLOv8 fine-tuning, with integrated scene graph generation for downstream reasoning tasks.",
+    "tags": ["PyTorch", "YOLOv8", "OpenCV", "CUDA"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "color": "rose",
+    "size": "small",
+    "status": "In Progress",
+    "features": [
+      "YOLOv8 fine-tuning pipeline",
+      "Scene graph generation",
+      "CUDA-optimized inference"
+    ]
+  },
+  {
+    "id": "vision-system",
+    "name": "Vision System",
+    "shortDesc": "Real-time object detection & scene understanding pipeline",
+    "longDesc": "An end-to-end computer vision system for real-time multi-class object detection using YOLOv8 fine-tuning, with integrated scene graph generation for downstream reasoning tasks.",
+    "tags": ["PyTorch", "YOLOv8", "OpenCV", "CUDA"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "color": "rose",
+    "size": "small",
+    "status": "In Progress",
+    "features": [
+      "YOLOv8 fine-tuning pipeline",
+      "Scene graph generation",
+      "CUDA-optimized inference"
+    ]
+  },
+  {
+    "id": "vision-system",
+    "name": "Vision System",
+    "shortDesc": "Real-time object detection & scene understanding pipeline",
+    "longDesc": "An end-to-end computer vision system for real-time multi-class object detection using YOLOv8 fine-tuning, with integrated scene graph generation for downstream reasoning tasks.",
+    "tags": ["PyTorch", "YOLOv8", "OpenCV", "CUDA"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "color": "rose",
+    "size": "small",
+    "status": "In Progress",
+    "features": [
+      "YOLOv8 fine-tuning pipeline",
+      "Scene graph generation",
+      "CUDA-optimized inference"
+    ]
+  }
+]
