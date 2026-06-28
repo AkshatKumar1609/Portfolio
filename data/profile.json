@@ -27,28 +27,42 @@
     "leetcode": {
       "username": "AkshatKr2005",
       "profileUrl": "https://leetcode.com/u/AkshatKr2005/",
-      "staticRating": "1890",
+      "staticRating": "1886",
       "staticBadge": "Knight"
     },
     "codeforces": {
       "handle": "AkshatKr1609",
       "profileUrl": "https://codeforces.com/profile/AkshatKr1609",
-      "staticRating": "798",
+      "staticRating": "750",
       "staticRank": "Newbie"
     },
     "codechef": {
-      "username": "stud_dawn_22",
-      "profileUrl": "https://www.codechef.com/users/stud_dawn_22",
-      "staticRating": "1432",
+      "username": "akshatkr1609",
+      "profileUrl": "https://www.codechef.com/users/akshatkr1609",
+      "staticRating": "1600",
       "stars": "3★"
     }
   },
   "skills": [
-    "Python", "PyTorch", "TensorFlow", "Scikit-Learn",
-    "OpenCV", "NumPy", "Pandas", "Matplotlib",
-    "FastAPI", "Flask", "Next.js", "TypeScript",
-    "PostgreSQL", "MongoDB", "Redis",
-    "Docker", "Git", "Linux", "Jupyter"
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-Learn",
+    "OpenCV",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "FastAPI",
+    "Flask",
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "Docker",
+    "Git",
+    "Linux",
+    "Jupyter"
   ],
   "experience": [
     {
@@ -66,7 +80,11 @@
   "status": {
     "availability": "Available For Hire",
     "responseTime": "< 24 hours",
-    "preferredRoles": ["ML Engineer", "DL Researcher", "SWE Intern"],
+    "preferredRoles": [
+      "ML Engineer",
+      "DL Researcher",
+      "SWE Intern"
+    ],
     "workMode": "Remote / Hybrid"
   }
 }

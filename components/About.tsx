@@ -145,7 +145,7 @@ function CodingCard({
 
 
 export default function About({ profile }: { profile: Profile }) {
-  const { lc, cf, loading } = useCodingStats(
+  const { lc, cf, cc, loading } = useCodingStats(
     profile.competitiveProgramming.leetcode.username,
     profile.competitiveProgramming.codeforces.handle
   );
@@ -283,7 +283,7 @@ export default function About({ profile }: { profile: Profile }) {
             platform="CodeChef"
             profileUrl={profile.competitiveProgramming.codechef.profileUrl}
             ratingLabel="Rating"
-            ratingValue={profile.competitiveProgramming.codechef.staticRating}
+            ratingValue={cc.rating !== '---' ? cc.rating : profile.competitiveProgramming.codechef.staticRating}
             cardBg="var(--card-mint)"
             title={profile.competitiveProgramming.codechef.stars}
           />
